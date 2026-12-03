@@ -1,0 +1,12 @@
+id = "typo3-typoscript"
+name = "TYPO3 TypoScript"
+version = "0.0.1"
+schema_version = 1
+authors = ["Joel Mai <mai@mindshape.de>"]
+description = "Language support for TYPO3 TypoScript (.typoscript)."
+repository = "https://github.com/mai-space/zed-typo3-typoscript"
+snippets = ["./snippets/typoscript.json"]
+
+[grammars.typoscript]
+repository = "https://github.com/Teddytrombone/tree-sitter-typoscript"
+rev = "b5d0162b328ec52cf300054a8a23d47f84f55cb4"

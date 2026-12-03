@@ -1,0 +1,52 @@
+{
+  "page object": {
+    "prefix": "page",
+    "body": [
+      "page = PAGE",
+      "page {",
+      "\ttypeNum = 0",
+      "\t10 = ${1:FLUIDTEMPLATE}",
+      "\t10 {",
+      "\t\t$0",
+      "\t}",
+      "}"
+    ],
+    "description": "Basis PAGE-Objekt"
+  },
+  "fluidtemplate": {
+    "prefix": "ft",
+    "body": [
+      "${1:10} = FLUIDTEMPLATE",
+      "${1:10} {",
+      "\ttemplateName = ${2:Default}",
+      "\ttemplateRootPaths {",
+      "\t\t10 = EXT:${3:sitepackage}/Resources/Private/Templates/",
+      "\t}",
+      "\tpartialRootPaths {",
+      "\t\t10 = EXT:${3:sitepackage}/Resources/Private/Partials/",
+      "\t}",
+      "\tlayoutRootPaths {",
+      "\t\t10 = EXT:${3:sitepackage}/Resources/Private/Layouts/",
+      "\t}",
+      "\t$0",
+      "}"
+    ],
+    "description": "FLUIDTEMPLATE-Objekt"
+  },
+  "condition": {
+    "prefix": "cond",
+    "body": [
+      "[${1:request.getPageArguments().getPageId() == 1}]",
+      "\t$0",
+      "[END]"
+    ],
+    "description": "TypoScript Condition (SEL)"
+  },
+  "import": {
+    "prefix": "import",
+    "body": [
+      "@import 'EXT:${1:sitepackage}/Configuration/TypoScript/${2:Setup.typoscript}'"
+    ],
+    "description": "@import Statement"
+  }
+}
